@@ -32,6 +32,10 @@ The baseline is a harmonic (Laplace) fill with an error bar that grows with dist
 
 ![Calibration](figures/f3_calibration.png)
 
+## Official error maps
+
+The scoring server returns one map per dataset (rows: mask types; columns: input, ground truth, our mean, |error|, our std, |error|/std). They are in [`figures/server_error_maps/`](figures/server_error_maps), for example [STEM](figures/server_error_maps/stem.png) and [AFM height](figures/server_error_maps/afm_height.png). Full server responses are in `results/server/`.
+
 ## Where it fails
 
 * **Large holes and stopped scans:** NRMSE is still 0.05–0.15 for `lakes` and `cutoff`. Beyond the covariance range the fill can only be the trend, and the uncertainty says so (bright regions in the bottom row of the first figure).
