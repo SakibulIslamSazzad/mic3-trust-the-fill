@@ -10,6 +10,8 @@ Each image teaches its own model. The spatial covariance of an image is measured
 
 ![Official scores](figures/f2_scores.png)
 
+**Video (1:28):** [video/mic3_trust_the_fill_video.mp4](video/mic3_trust_the_fill_video.mp4) · narration in [video/narration_script.md](video/narration_script.md)
+
 ## Official scores (scoring server, all images, per-mask-type averages)
 
 | Dataset | CRPS baseline → ours | NRMSE baseline → ours | Coverage 90 % | Calibration error | SSIM |
